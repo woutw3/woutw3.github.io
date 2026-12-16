@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Your Name</title>
+<meta name="claude:search" content="A minimal personal homepage with a name, a short bio and a single link to a GitHub profile. Plain type on a soft blue background that follows light and dark mode. Similar to a simple link-in-bio or portfolio landing page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap">
+<style>
+:root{
+  --bg:#e8eef3; --ink:#13233a; --muted:#52627a; --accent:#2a55e5; --line:#b9c6d4;
+  color-scheme: light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#0f1a2b;--ink:#e6edf6;--muted:#9aabc2;--accent:#7b9bff;--line:#2b3b55;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0f1a2b;--ink:#e6edf6;--muted:#9aabc2;--accent:#7b9bff;--line:#2b3b55;color-scheme:dark}
+*{box-sizing:border-box}
+html{height:100%}
+body{
+  margin:0;min-height:100%;background:var(--bg);color:var(--ink);
+  font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;
+  display:flex;align-items:center;
+}
+main{width:100%;max-width:40rem;margin:0 auto;padding:3rem 1.5rem}
+h1{font-size:clamp(3rem,13vw,6.5rem);line-height:.95;letter-spacing:-.03em;font-weight:700;margin:0 0 1.5rem}
+p{font-size:1.2rem;line-height:1.55;color:var(--muted);margin:0 0 2.5rem;max-width:32rem}
+a{
+  display:inline-block;color:var(--ink);font-weight:700;font-size:1.1rem;text-decoration:none;
+  padding:.8rem 1.2rem;border:2px solid var(--ink);border-radius:.4rem;
+  transition:background .15s,color .15s,border-color .15s;
+}
+a:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){a{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Your Name</h1>
+  <p>I make things for fun and keep the code on GitHub. Replace this line with a sentence about what you work on or care about.</p>
+  <a href="https://github.com/woutw3">See my GitHub</a>
+</main>
+</body>
+</html>
